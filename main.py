@@ -1,4 +1,4 @@
-import requests
+import numpy
 from fastapi import FastAPI 
 
 app = FastAPI()
