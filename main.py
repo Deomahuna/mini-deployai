@@ -1,6 +1,6 @@
 import numpy
 from fastapi import FastAPI 
-import os puis DATABASE_URL = os.environ["DATABASE_URL"]
+
 
 app = FastAPI()
 
